@@ -1,0 +1,8 @@
+{
+  "name": "Photo Pencil Sketch Editor",
+  "description": "Convert your images and photos into beautiful pencil sketches, charcoal drawings, blueprints, and hand-drawn outline art with professional dynamic controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
